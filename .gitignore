@@ -62,3 +62,4 @@ typings/
 
 # test temp files
 tests/resources/output.yml
+package-lock.json

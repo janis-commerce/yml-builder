@@ -1,6 +1,6 @@
 # yml-builder
 
-[![Build Status](https://travis-ci.org/janis-commerce/yml-builder.svg?branch=master)](https://travis-ci.org/janis-commerce/yml-builder)
+![Build Status](https://github.com/janis-commerce/yml-builder/workflows/Build%20Status/badge.svg)
 [![Coverage Status](https://coveralls.io/repos/github/janis-commerce/yml-builder/badge.svg?branch=master)](https://coveralls.io/github/janis-commerce/yml-builder?branch=master)
 
 A package for build a single yml file from multiple source files.
